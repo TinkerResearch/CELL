@@ -1,0 +1,31 @@
+{
+  "model_name": "CELL-1",
+  "version": "1.0.0",
+  "base_model": "openai-community/gpt2",
+  "architecture": "GPT-2",
+  "training_method": "LoRA",
+  "dataset": "Simple English Wikipedia",
+  "parameters": {
+    "total": 125250816,
+    "trainable": 811008
+  },
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": [
+      "c_attn",
+      "c_proj"
+    ]
+  },
+  "training": {
+    "chunks_completed": 33,
+    "optimizer_updates": 9025,
+    "learning_rate": 0.00005,
+    "micro_batch_size": 1,
+    "gradient_accumulation": 8,
+    "context_length": 1024,
+    "hardware": "NVIDIA Tesla T4",
+    "platform": "Google Colab"
+  }
+}

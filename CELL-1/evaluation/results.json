@@ -1,0 +1,13 @@
+{
+  "model": "CELL-1",
+  "version": "1.0.0",
+  "benchmark": "WikiText-2",
+  "comparison": {
+    "base_model": "GPT-2",
+    "base_model_loss": 3.3680,
+    "base_model_perplexity": 29.02,
+    "cell1_loss": 3.4223,
+    "cell1_perplexity": 30.64
+  },
+  "result": "CELL-1 did not outperform the base GPT-2 model on this evaluation."
+}

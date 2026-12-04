@@ -12,9 +12,9 @@ CELL-1
 
 CELL is developed under **Tinker**, an independent research lab focused on experimenting with AI, language models, and machine learning.
 
-GitHub: [@TinkerResearch](https://github.com/TinkerResearch)
-HuggingFace [@TinkerResearch](https://huggingface.com/TinkerResearch)
-X (formerly Tiwtter): [@TinkerResearch](https://x.com/TinkerResearch)
+- GitHub: [@TinkerResearch](https://github.com/TinkerResearch)
+- HuggingFace [@TinkerResearch](https://huggingface.com/TinkerResearch)
+- X (formerly Tiwtter): [@TinkerResearch](https://x.com/TinkerResearch)
 
 ## License
 The project source code is licensed under Apache License 2.0 unless stated otherwise.
